@@ -1,6 +1,7 @@
 #include <stdio.h>
 
 int main(void) {
-  printf("hello\n");
+  int x = 10;
+  printf("hello %d\n", x);
   return 0;
 }
